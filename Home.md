@@ -5,7 +5,7 @@ This wiki will also provide instructions on how to use and continue to develop t
 # Getting Started
 The following links will take you to the topics respective pages.
 ### [Python](www.google.com)
-### [Github](www.google.com)
+### [Github](https://github.com/aborger/FruitCount/wiki/Github)
 ### [Anaconda](www.google.com)
 ### [Tensorflow](www.google.com)
 ### [FruitCount](www.google.com)
