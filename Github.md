@@ -51,7 +51,7 @@ You will want to commit changes every time you successfully add a new feature or
 Another method can be used to make this process quicker:
 
 1. Make an alias containing commit and add commands: ```$ git config --global alias.ac "commit -am"```
-2. Now you can add files and commit with this command ```$ git ac "Commit Message"
+2. Now you can add files and commit with this command ```$ git ac "Commit Message"```
     
 ### Merge branches
 Pretty self explanatory this merges the branches
