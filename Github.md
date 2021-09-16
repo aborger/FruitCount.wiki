@@ -47,6 +47,11 @@ You will want to commit changes every time you successfully add a new feature or
     * Linux:
         * Press 'ctrl + x' then 'y' to save changes
 4. If there are new files (untracked files): ```$ git add . ```
+
+Another method can be used to make this process quicker:
+
+1. Make an alias containing commit and add commands: ```$ git config --global alias.ac "commit -am"```
+2. Now you can add files and commit with this command ```$ git ac "Commit Message"
     
 ### Merge branches
 Pretty self explanatory this merges the branches
